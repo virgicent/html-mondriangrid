@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mondrian Project</title>
+  <style>
+    /* 
+    Write your CSS here 
+    Gap Colour: #000
+    White: #F0F1EC
+    Red: #E72F24
+    Black: #232629
+    Blue: #004592
+    Yellow: #F9D01E
+
+    For dimensions, see dimensions.png image.
+    HINT: Remember you can't change the properties of grid lines.
+    But grid lines are transparent!
+    */
+    .container{
+      display: grid;
+      background-color: navy;
+      width: ;
+      
+      height: 100vh;
+      display: grid;
+      gap-color: #0000;
+      gap: 10px;
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+      grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    }
+
+    h1{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    p{
+      text-align: center;
+      
+    }
+
+    .red{
+      background-color: #E72F24;
+      grid-area: 1/1/7/5;
+    }
+
+    .white1{
+      background-color: #F0F1EC;
+      grid-area: 1/5/7/14;
+    }
+
+    .white2{
+      background-color: #F0F1EC;
+      grid-area: 7/1/12/5;
+    }
+
+    .white3{
+      background-color: #F0F1EC;
+      grid-template-columns: span ;
+      grid-area: 7/5/12/12;
+    }
+
+    .black{
+      background-color: black;
+      grid-area: 7/12/9/14;
+    }
+
+    .white4{
+      background-color: #F0F1EC;
+      grid-area: 12/1/13/5;
+    }
+
+    .yellow{
+      background-color: #F9D01E;
+      grid-area: 12/5/12/9;
+    }
+
+    .green{
+      background-color: green;
+      grid-area: 12/9/13/12;
+    }
+
+    .white5{
+      background-color: #F0F1EC;
+      grid-area: 9/12/13/14;
+    }
+
+    .white{
+      color: white;
+    }
+
+
+
+
+  </style>
+</head>
+
+<body>
+  <!-- Write your HTML here -->
+   <div class="container">
+    <div class="item red"><h1 class="white">I'M RED</h1></div>
+    <div class="item white1"><h1>I'M WHITE</h1></div>
+    <div class="item white2"><h1>I'M WHITE</h1></div>
+    <div class="item white3"><h1>I'M WHITE</h1></div>
+    <div class="item black"><p class="white">I'M BLACK</p></div>
+    <!-- <div class="item Black"><h1>I'M RED</h1></div> -->
+    <div class="item white4"><h1>I'M WHITE</h1></div>
+    <div class="item yellow"><h1>I'M YELLOW</h1></div>
+    <div class="item green"><h1 class="white">I'M GREEN</h1></div>
+    <div class="item white5"><p>I'M WHITE</p></div>
+  </div>
+</body>
+
+</html>
